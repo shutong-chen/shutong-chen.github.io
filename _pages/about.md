@@ -18,13 +18,13 @@ My research interests include:
 
 Feel free to drop me an **email (shutong.chen@kcl.ac.uk)** or add me on **Steam (889940925)** if you have any questions (▰˘◡˘▰). 
 
-Education
-======
+<h1 id="education" class="home-section-title">Education</h1>
+
 * Ph.D in AI for Wireless Communications, King's College London, 2023.9 - 2027.8 (expected)
 * M.S. in Internet Engineering, University College London, 2022.9 - 2023.9
 * B.S. in Communication Engineering, Chongqing University, 2018.9 - 2022.6
 
-<h1 id="demo" style="margin-top: 1rem; scroll-margin-top: 4.5rem;">Demo</h1>
+<h1 id="demo" class="home-section-title">Demo</h1>
 
 <h2 style="margin: 0 0 0.35em; padding: 0; border: 0; font-size: 1em;
            text-align: center; color: color-mix(in srgb, var(--global-text-color) 60%, #666);">
@@ -38,7 +38,7 @@ Education
   <a href="{{ '/files/robot-demo-2x.mp4' | relative_url }}">Download the demo video</a>
 </video>
 
-<h1 id="publication" style="margin-top: 1rem;">Publication</h1>
+<h1 id="publication" class="home-section-title">Publication</h1>
 
 {% assign papers_all = site.data.papers %}
 {% for paper in papers_all %}
