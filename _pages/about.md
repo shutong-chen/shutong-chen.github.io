@@ -24,6 +24,20 @@ Education
 * M.S. in Internet Engineering, University College London, 2022.9 - 2023.9
 * B.S. in Communication Engineering, Chongqing University, 2018.9 - 2022.6
 
+<h1 id="demo" style="margin-top: 1rem; scroll-margin-top: 4.5rem;">Demo</h1>
+
+<h2 style="margin: 0 0 0.35em; padding: 0; border: 0; font-size: 1em;
+           text-align: center; color: color-mix(in srgb, var(--global-text-color) 60%, #666);">
+  Task: Fault Detection and Recovery in Mobile Pick-and-Place
+</h2>
+<video controls playsinline preload="metadata" width="960" height="540"
+       style="display: block; width: 100%; height: auto;"
+       aria-label="Fault detection and recovery in mobile pick-and-place at 2× speed"
+       poster="{{ '/files/robot-demo-2x.jpg' | relative_url }}">
+  <source src="{{ '/files/robot-demo-2x.mp4' | relative_url }}" type="video/mp4">
+  <a href="{{ '/files/robot-demo-2x.mp4' | relative_url }}">Download the demo video</a>
+</video>
+
 Publication
 ======
 {% assign papers_all = site.data.papers %}
@@ -54,20 +68,6 @@ Publication
   </tr>
 </table>
 {% endfor %}
-
-<h1 id="demo" style="margin-top: 1rem; scroll-margin-top: 4.5rem;">Demo</h1>
-
-<h2 style="margin: 0 0 0.35em; padding: 0; border: 0; font-size: 1em;
-           text-align: center; color: color-mix(in srgb, var(--global-text-color) 60%, #666);">
-  Task: Fault Detection and Recovery in Mobile Pick-and-Place
-</h2>
-<video controls playsinline preload="metadata" width="960" height="540"
-       style="display: block; width: 100%; height: auto;"
-       aria-label="Fault detection and recovery in mobile pick-and-place at 2× speed"
-       poster="{{ '/files/robot-demo-2x.jpg' | relative_url }}">
-  <source src="{{ '/files/robot-demo-2x.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/files/robot-demo-2x.mp4' | relative_url }}">Download the demo video</a>
-</video>
 
   <hr>
 
