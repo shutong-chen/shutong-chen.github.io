@@ -38,8 +38,8 @@ Education
   <a href="{{ '/files/robot-demo-2x.mp4' | relative_url }}">Download the demo video</a>
 </video>
 
-Publication
-======
+<h1 id="publication" style="margin-top: 1rem;">Publication</h1>
+
 {% assign papers_all = site.data.papers %}
 {% for paper in papers_all %}
 <table>
